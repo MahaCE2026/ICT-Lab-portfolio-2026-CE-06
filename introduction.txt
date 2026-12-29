@@ -1,0 +1,4 @@
+My name is Maha.
+I am a fisrt-semester Computer Engineering student
+I am learning Git and GitHub in AICT Lab.
+My goal is to improve my technical skills
